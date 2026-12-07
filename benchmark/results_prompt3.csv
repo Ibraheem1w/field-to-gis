@@ -1,0 +1,19 @@
+filename,seconds,had_gps,passed_checks,asset_type,serial_number,reading_value,condition
+IMG_3088.JPG,1.08,False,True,ok,"got '1548', expected 'T548'",ok,ok
+IMG_3090.JPG,0.91,False,True,ok,ok,ok,ok
+IMG_3092.JPG,0.86,False,True,ok,ok,ok,ok
+IMG_3093.JPG,0.93,False,True,ok,ok,ok,"got 'Damaged', expected 'Needs Maintenance'"
+IMG_3094.JPG,0.91,False,True,ok,"got '1545', expected 'T545'",ok,"got 'Good', expected 'Needs Maintenance'"
+IMG_3095.JPG,0.92,False,True,ok,ok,ok,ok
+IMG_3096.JPG,0.79,False,True,ok,ok,"got 'GAS METERS ELECTRICAL METERS', expected 'N/A'",ok
+IMG_3098.JPG,0.85,False,True,ok,ok,ok,"got 'Good', expected 'Needs Maintenance'"
+IMG_3099.JPG,0.89,False,True,ok,ok,ok,"got 'Needs Maintenance', expected 'Good'"
+IMG_3102.JPG,0.78,False,True,ok,ok,ok,ok
+IMG_3103.JPG,0.89,False,True,ok,"got '2005', expected 'UNKNOWN'",ok,ok
+IMG_3105.JPG,0.81,False,True,ok,ok,ok,ok
+IMG_3106.JPG,0.77,False,True,ok,ok,ok,ok
+IMG_3107.JPG,0.74,False,True,ok,ok,ok,ok
+IMG_3108.JPG,1.0,False,True,ok,ok,ok,ok
+IMG_3109.JPG,0.88,False,True,ok,ok,ok,ok
+IMG_3110.JPG,0.72,False,True,ok,ok,ok,ok
+IMG_3111.JPG,0.82,False,True,ok,"got '1276', expected 'P01276'",ok,ok

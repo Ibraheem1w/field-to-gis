@@ -1,0 +1,6 @@
+.env
+__pycache__/
+benchmark/photos/
+logs/
+.venv/
+.pytest_cache/

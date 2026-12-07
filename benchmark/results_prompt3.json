@@ -1,0 +1,13 @@
+{
+  "photos": 18,
+  "passed_checks": 18,
+  "fields_correct": 63,
+  "fields_total": 72,
+  "field_accuracy": 0.875,
+  "avg_seconds": 0.8634193472745311,
+  "avg_cost": 0.00013295,
+  "manual_seconds": 90.0,
+  "model_id": "amazon.nova-lite-v1:0",
+  "prompt_version": "3",
+  "run_date": "2026-12-07"
+}

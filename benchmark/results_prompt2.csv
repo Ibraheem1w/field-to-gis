@@ -1,0 +1,19 @@
+filename,seconds,had_gps,passed_checks,asset_type,serial_number,reading_value,condition
+IMG_3088.JPG,1.14,False,True,"got 'Electric Meter', expected 'Other'","got '1548', expected 'T548'",ok,ok
+IMG_3090.JPG,0.94,False,True,"got 'Electric Meter', expected 'Other'",ok,ok,ok
+IMG_3092.JPG,1.01,False,True,ok,ok,ok,ok
+IMG_3093.JPG,0.95,False,True,ok,ok,ok,"got 'Damaged', expected 'Needs Maintenance'"
+IMG_3094.JPG,1.07,False,True,ok,"got '1545', expected 'T545'",ok,"got 'Good', expected 'Needs Maintenance'"
+IMG_3095.JPG,0.96,False,True,ok,ok,ok,ok
+IMG_3096.JPG,0.82,False,True,"got 'Electric Meter', expected 'Other'",ok,ok,ok
+IMG_3098.JPG,0.79,False,True,ok,ok,ok,"got 'Good', expected 'Needs Maintenance'"
+IMG_3099.JPG,0.93,False,True,ok,ok,ok,"got 'Needs Maintenance', expected 'Good'"
+IMG_3102.JPG,0.83,False,True,ok,ok,"got 'Pedestrian Crossing', expected 'N/A'",ok
+IMG_3103.JPG,0.96,False,True,ok,"got '2005', expected 'UNKNOWN'",ok,ok
+IMG_3105.JPG,0.83,False,True,ok,ok,ok,ok
+IMG_3106.JPG,0.84,False,True,ok,ok,ok,ok
+IMG_3107.JPG,0.94,False,True,ok,ok,ok,ok
+IMG_3108.JPG,0.73,False,True,ok,ok,ok,ok
+IMG_3109.JPG,0.81,False,True,ok,ok,"got '25', expected 'Speed Limit 25'",ok
+IMG_3110.JPG,0.9,False,True,ok,ok,ok,ok
+IMG_3111.JPG,0.85,False,False,"got '(none)', expected 'Other'","got '(none)', expected 'P01276'","got '(none)', expected 'N/A'","got '(none)', expected 'Good'"
