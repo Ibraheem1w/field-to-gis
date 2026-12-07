@@ -33,23 +33,23 @@ Typing one record by hand takes roughly 90 seconds by my estimate.
 
 What I learned from the misses:
 
-- **Prompt v2** called transformers and utility cabinets "Electric Meter" because the list of types had no better fit, and it answered "Fire Extinguisher," which isn't an allowed type, so the checks refused that whole answer. That is the checks doing their job.
-- **Prompt v3** spelled out what counts as "Other," what a serial number is and isn't, how to write sign text, and what each condition means. Asset type went to 18 of 18.
-- **Serial numbers are the weak spot.** The model read a worn "T548" as "1548," took the casting year on a hydrant as its serial, and once made up a serial by mixing a tag number with digits from a phone number. Condition is also a judgment call it misses about 1 in 5 times.
+- With prompt v2, the model called transformers and utility cabinets "Electric Meter" because the list of types had no better fit, and it answered "Fire Extinguisher," which isn't an allowed type, so the checks refused that whole answer.
+- Prompt v3 spells out what counts as "Other," what a serial number is and isn't, how to write sign text, and what each condition means. Asset type went to 18 of 18.
+- Serial numbers are the weak spot. The model read a worn "T548" as "1548," took the casting year on a hydrant as its serial, and once made up a serial by mixing a tag number with digits from a phone number. Condition is also a judgment call it misses about 1 in 5 times.
 - That is why a person approves every record. In my own test run, the model read the extinguisher's tag as "1276" instead of "P01276." I approved it once without catching it, removed it with the rollback script, and added it again with the right serial.
 
-One honest caveat: I wrote the v3 rules after seeing the v2 misses on these same 18 photos, so part of the gain may be the rules fitting these photos. The fair test is new photos the model has never seen.
+I wrote the v3 rules after seeing the v2 misses on these same 18 photos, so part of the gain may be the rules fitting these photos. The fair test is new photos the model has never seen.
 
 ## Safeguards
 
-- **Human approval:** nothing reaches the map without a named reviewer.
-- **Strict checks:** answers with extra fields, wrong values or broken JSON are refused, not trimmed or guessed at.
-- **Location:** a record never gets a location nobody chose. My first batch of photos had no GPS because camera location was off, and the app blocked every one until a location was entered.
-- **Prompt injection:** text in a photo is treated only as something to read, and it can only end up as a field value that a person reviews.
-- **Undo:** `python rollback.py <object id> "Your Name"` removes a record and logs who removed it.
-- **Kill switch:** setting `WRITES_PAUSED=true` in `.env` stops all map writes without changing code.
-- **Scoped keys:** the AWS user can only call one model. The ArcGIS key can only reach this one layer and expires after 90 days. Both live in local files that are never committed.
-- **Reviewer correction rate:** the Results tab reads the audit log and shows how often reviewers had to change each field, so quality keeps being measured after the benchmark.
+- Human approval: nothing reaches the map without a named reviewer.
+- Strict checks: answers with extra fields, wrong values or broken JSON are refused, not trimmed or guessed at.
+- Location: a record never gets a location nobody chose. My first batch of photos had no GPS because camera location was off, and the app blocked every one until a location was entered.
+- Prompt injection: text in a photo is treated only as something to read, and it can only end up as a field value that a person reviews.
+- Undo: `python rollback.py <object id> "Your Name"` removes a record and logs who removed it.
+- Kill switch: setting `WRITES_PAUSED=true` in `.env` stops all map writes without changing code.
+- Scoped keys: the AWS user can only call one model. The ArcGIS key can only reach this one layer and expires after 90 days. Both live in local files that are never committed.
+- Reviewer correction rate: the Results tab reads the audit log and shows how often reviewers had to change each field, so quality keeps being measured after the benchmark.
 
 How the code itself is checked (rules, property tests, and a mutation check that plants 13 bugs and confirms the tests catch every one) is in [VERIFICATION.md](VERIFICATION.md).
 
